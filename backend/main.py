@@ -64,6 +64,15 @@ app = FastAPI(
 )
 
 
+from fastapi.middleware.cors import CORSMiddleware
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],
+    allow_credentials=False,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
+
 # --------------------------------------------------
 # DATABASE INITIALIZATION
 # --------------------------------------------------
@@ -482,7 +491,7 @@ def get_my_cart(
 # CHECKOUT API
 # --------------------------------------------------
 
-MCP_SERVER_URL = "http://127.0.0.1:8000/mcp"
+MCP_SERVER_URL = os.getenv("MCP_SERVER_URL", f"http://127.0.0.1:{os.getenv('PORT', '8000')}/mcp")
 
 
 async def call_checkout_mcp_tool(

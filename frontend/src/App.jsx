@@ -1,3 +1,4 @@
+const API_BASE = (import.meta.env.VITE_API_BASE_URL || "").replace(/\/$/, "");
 
 import { useEffect, useState } from "react";
 import "./App.css";
@@ -109,7 +110,7 @@ function App() {
     setCartError("");
 
     try {
-      const response = await fetch("/api/cart", {
+      const response = await fetch(`${API_BASE}/api/cart", {
         headers: {
           Authorization: `Bearer ${accessToken}`,
         },
@@ -142,7 +143,7 @@ function App() {
     setHighValueConfirmed(false);
 
     try {
-      const response = await fetch("/api/checkout/preview", {
+      const response = await fetch(`${API_BASE}/api/checkout/preview", {
         method: "POST",
         headers: {
           Authorization: `Bearer ${token}`,
@@ -180,7 +181,7 @@ function App() {
     setCheckoutError("");
 
     try {
-      const response = await fetch("/api/checkout/confirm", {
+      const response = await fetch(`${API_BASE}/api/checkout/confirm", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -350,7 +351,7 @@ function App() {
 
       if (savedToken) {
         try {
-          const response = await fetch("/api/auth/me", {
+          const response = await fetch(`${API_BASE}/api/auth/me", {
             headers: {
               Authorization: `Bearer ${savedToken}`,
             },
@@ -371,7 +372,7 @@ function App() {
         }
       }
 
-      const response = await fetch("/api/eval/token", {
+      const response = await fetch(`${API_BASE}/api/eval/token", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -388,7 +389,7 @@ function App() {
       localStorage.setItem("twiggy_access_token", data.token);
       setToken(data.token);
 
-      const profileResponse = await fetch("/api/auth/me", {
+      const profileResponse = await fetch(`${API_BASE}/api/auth/me", {
         headers: {
           Authorization: `Bearer ${data.token}`,
         },
@@ -431,7 +432,7 @@ function App() {
     setToolTrace([]);
 
     try {
-      const response = await fetch("/api/chat", {
+      const response = await fetch(`${API_BASE}/api/chat", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",

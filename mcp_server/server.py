@@ -1,3 +1,4 @@
+import os
 
 import json
 import uuid
@@ -33,7 +34,7 @@ with open(DATASET_DIR / "restaurants.json", "r", encoding="utf-8") as file:
 # --------------------------------------------------
 
 auth_settings = AuthSettings(
-    issuer_url="http://127.0.0.1:8000",
+    issuer_url=os.getenv("PUBLIC_BASE_URL", "http://127.0.0.1:8000"),
      resource_server_url=None,
     validate_token_resource=False
 )

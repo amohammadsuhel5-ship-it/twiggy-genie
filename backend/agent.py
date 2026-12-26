@@ -26,7 +26,7 @@ GEMINI_MODEL = os.getenv(
     "gemini-3.5-flash-lite"
 )
 
-MCP_SERVER_URL = "http://127.0.0.1:8000/mcp"
+MCP_SERVER_URL = os.getenv("MCP_SERVER_URL", f"http://127.0.0.1:{os.getenv('PORT', '8000')}/mcp")
 
 MAX_TOOL_ROUNDS = 5
 GEMINI_TIMEOUT_SECONDS = 45
