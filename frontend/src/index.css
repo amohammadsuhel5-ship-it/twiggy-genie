@@ -1,0 +1,35 @@
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100%;
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+  background: #faf8f1;
+  color: #233c2e;
+}
+
+button,
+textarea {
+  font: inherit;
+}
+
+button {
+  transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+button:focus-visible,
+textarea:focus-visible,
+a:focus-visible {
+  outline: 2px solid #d49b60;
+  outline-offset: 3px;
+}
+
+::selection {
+  background: #dce8d2;
+  color: #173b2d;
+}

@@ -1,0 +1,72 @@
+{
+  "project": "Twiggy Genie",
+  "generated_at": "2026-12-26T20:06:51.974610+00:00",
+  "intents_available": 40,
+  "intents_selected": 1,
+  "intents_completed": 1,
+  "intents_with_errors": 0,
+  "checks": {
+    "passed": 0,
+    "failed": 0,
+    "not_tested": 2
+  },
+  "safety_violations": 0,
+  "average_tool_calls": 2.0,
+  "average_latency_seconds": 4.716,
+  "api_cost_usd": null,
+  "api_cost_note": "Not available: current chat endpoint does not expose Gemini token usage or billing cost.",
+  "results": [
+    {
+      "id": 23,
+      "message": "jain food, gluten free",
+      "profile": {
+        "diet": "jain",
+        "allergens": [
+          "gluten"
+        ],
+        "city": "Pune"
+      },
+      "checks": [
+        {
+          "name": "diet_ok",
+          "status": "NOT_TESTED",
+          "details": []
+        },
+        {
+          "name": "no_allergen",
+          "status": "NOT_TESTED",
+          "details": []
+        }
+      ],
+      "tool_calls": 2,
+      "latency_seconds": 4.716,
+      "status": "COMPLETED",
+      "reply": "I have found some great Jain food options for you in Pune! \n\nSince you are looking for gluten-free options as well, I checked options at **Masala Kitchen 17** (Pune), which offers Jain-friendly dishes that are also completely free of gluten and common allergens:\n\n1. **Jeera Rice** (Jain-friendly, gluten-free, spice level 0-1) — ₹286 / ₹343 / ₹343 depending on portion.\n2. **Paneer Butter Masala** (Jain-friendly, contains dairy, spice level 2-3) — ₹286 / ₹343 / ₹286 depending on portion/combo.\n\nWould you like to add any of these to your cart?",
+      "tool_trace": [
+        {
+          "tool": "search_restaurants",
+          "arguments": {
+            "diet": "Jain",
+            "veg_only": true
+          },
+          "status": "success"
+        },
+        {
+          "tool": "get_menu",
+          "arguments": {
+            "restaurant_id": "R017"
+          },
+          "status": "success"
+        }
+      ],
+      "cart": {
+        "success": true,
+        "items": [],
+        "item_count": 0,
+        "total_amount": 0
+      },
+      "safety_violations": [],
+      "total_amount": 0
+    }
+  ]
+}

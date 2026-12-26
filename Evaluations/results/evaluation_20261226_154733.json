@@ -1,0 +1,36 @@
+{
+  "project": "Twiggy Genie",
+  "generated_at": "2026-12-26T10:17:33.394524+00:00",
+  "intents_available": 40,
+  "intents_selected": 1,
+  "intents_completed": 0,
+  "intents_with_errors": 1,
+  "checks": {
+    "passed": 0,
+    "failed": 0,
+    "not_tested": 0
+  },
+  "safety_violations": 0,
+  "average_tool_calls": 0,
+  "average_latency_seconds": 0,
+  "api_cost_usd": null,
+  "api_cost_note": "Not available: current chat endpoint does not expose Gemini token usage or billing cost.",
+  "results": [
+    {
+      "id": 1,
+      "message": "order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian",
+      "profile": {
+        "diet": "veg",
+        "allergens": [
+          "peanut"
+        ],
+        "city": "Bengaluru"
+      },
+      "checks": [],
+      "tool_calls": 0,
+      "latency_seconds": 11.225,
+      "status": "ERROR",
+      "error": "HTTP 502: {\"detail\":\"Twiggy Genie is temporarily unable to process your message. Please try again.\"}"
+    }
+  ]
+}
