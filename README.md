@@ -1,4 +1,4 @@
-# Twiggy Genie — AI Food-Ordering Agent & MCP Server
+# Twiggy Genie — AI Food-Ordering Agent 
 
 Built for **AccioJob India AI Open (Round 2 · AI Engineer Build Track)**. Twiggy Genie is a full-stack conversational food-ordering platform combining a FastAPI commerce backend, an authenticated Streamable HTTP Model Context Protocol (MCP) server, deterministic dietary/allergen/budget guardrails, and a Google Gemini-powered React web application.
 
