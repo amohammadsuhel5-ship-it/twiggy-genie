@@ -4,7 +4,7 @@ Built for **AccioJob India AI Open (Round 2 · AI Engineer Build Track)**. Twigg
 
 ## Live Deployments
 
-- **Live Web App (Vercel):** https://twiggy-genie-z8kk-m35ub7cao-amohammadsuhel5-ship-it.vercel.app
+- **Live Web App (Vercel):**https://twiggy-genie-z8kk.vercel.app
 - **Live Backend API (Render):** https://twiggy-genie-stmm.onrender.com
 - **Interactive API Docs (Swagger):** https://twiggy-genie-stmm.onrender.com/docs
 - **Streamable HTTP MCP Server:** https://twiggy-genie-stmm.onrender.com/mcp
